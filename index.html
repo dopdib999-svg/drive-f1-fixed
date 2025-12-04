@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Super Star Car</title>
+  <style>
+    body {
+      padding: 25px;
+      background-color: #0C0D14;
+      color: #5C6AC4;
+      font-family: Nunito, Arial, Helvetica, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    iframe {
+      width: 960px;
+      height: 540px;
+      border: none;
+      background: linear-gradient(290deg, #3b2b73 55%, #6f2f93, #6f2f93);
+      background-color: #654383;
+    }
+  </style>
+  <script>
+    function showTime() {
+      document.getElementById('currentTime').textContent = new Date().toUTCString();
+    }
+    window.onload = function () {
+      showTime();
+      setInterval(showTime, 1000);
+    };
+  </script>
+</head>
+<body>
+  <h1>Super Star Car</h1>
+  <div id="currentTime"></div>
+  <iframe
+    src="https://games.crazygames.com/en_US/super-star-car/index.html"
+    title="Super Star Car"
+    allowfullscreen
+    sandbox="allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-presentation allow-scripts allow-same-origin allow-downloads allow-popups">
+  </iframe>
+</body>
+</html>
